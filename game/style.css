@@ -1,0 +1,7 @@
+@font-face{font-family:Verdana;src:local('Verdana'),local('Noto Sans'),local('DejaVu Sans'),local('Arial')}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#071522;font-family:Verdana,Geneva,Tahoma,sans-serif;color:#eaf6ff}
+#wrap{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:14px;background:radial-gradient(1200px 600px at 50% 0%,#123a5c 0%,#071522 62%)}
+#game{width:min(1280px,98vw);height:auto;aspect-ratio:16/9;display:block;border-radius:14px;box-shadow:0 24px 70px rgba(0,0,0,.55),0 0 0 2px rgba(140,210,255,.25);background:#79b7e8;cursor:crosshair}
+#hint{font-size:13px;letter-spacing:.02em;color:#b9d9ef;text-align:center}
+@media (max-width:640px){#hint{font-size:11px}}
